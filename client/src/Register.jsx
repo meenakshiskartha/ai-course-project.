@@ -51,7 +51,7 @@ const handleRegister = async () => {
     setLoading(true);
     setError("");
 
-    const res = await fetch("http://127.0.0.1:5000/register", {
+    const res = await fetch(`${import.meta.env.VITE_API_URL}/register`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

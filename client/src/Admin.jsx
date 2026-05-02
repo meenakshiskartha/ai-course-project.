@@ -5,7 +5,7 @@ function Admin() {
   const [totalRevenue, setTotalRevenue] = useState(0);
 
   useEffect(() => {
-    fetch("http://localhost:5000/admin/users")
+    fetch("https://ai-course-project.onrender.com/admin/users")
       .then((res) => res.json())
       .then((data) => {
         if (data.success) {

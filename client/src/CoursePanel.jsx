@@ -35,7 +35,7 @@ useEffect(() => {
 
   const user = JSON.parse(localStorage.getItem("currentUser"));
 
-  fetch("http://localhost:5000/comment", {
+  fetch("https://ai-course-project.onrender.com/comment", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -52,7 +52,7 @@ useEffect(() => {
   useEffect(() => {
   const user = JSON.parse(localStorage.getItem("currentUser"));
 
-  fetch(`http://localhost:5000/comment/${user.email}`)
+  fetch(`https://ai-course-project.onrender.com/comment/${user.email}`)
     .then(res => res.json())
     .then(data => {
       setComments(data.comments || []);
@@ -81,7 +81,7 @@ useEffect(() => {
 
         const user = JSON.parse(localStorage.getItem("currentUser"));
 
-        fetch("http://localhost:5000/progress", {
+        fetch("https://ai-course-project.onrender.com/progress", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
